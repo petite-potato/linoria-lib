@@ -1,6 +1,6 @@
 -- New example script written by wally
 
-local repo = 'https://raw.githubusercontent.com/XyzApi/LinoriaLib/main/'
+local repo = 'https://raw.githubusercontent.com/petite-potato/linoria-lib/refs/heads/main/'
 
 local Library = loadstring(game:HttpGet(repo .. 'Library.lua'))()
 local ThemeManager = loadstring(game:HttpGet(repo .. 'addons/ThemeManager.lua'))()
